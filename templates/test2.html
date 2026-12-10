@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A demonstration of modern HTML elements">
+    <meta name="theme-color" content="#1f2937">
+    <title>Pure HTML Demonstration</title>
+
+    <style>
+        :root { color-scheme: light dark; }
+        body {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2rem;
+            font-family: system-ui, sans-serif;
+            line-height: 1.6;
+        }
+        section {
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #80808080;
+        }
+        code, pre { background: #80808020; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #808080; padding: 0.5rem; }
+        fieldset { margin-bottom: 1rem; }
+        input, textarea, select, button { margin: 0.25rem 0; }
+        dialog { max-width: 32rem; }
+        iframe { width: 100%; min-height: 220px; }
+        nav a { margin-right: 1rem; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+        }
+        .card {
+            padding: 1rem;
+            border: 1px solid #80808080;
+            border-radius: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <hgroup>
+            <h1>HTML Feature Demonstration</h1>
+            <p>This document demonstrates HTML elements without JavaScript.</p>
+        </hgroup>
+
+        <nav aria-label="Page navigation">
+            <a href="#text">Text</a>
+            <a href="#media">Media</a>
+            <a href="#forms">Forms</a>
+            <a href="#interactive">Interactive</a>
+            <a href="#other">Other</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="text">
+            <h2>Text and Semantic Elements</h2>
+
+            <article>
+                <header>
+                    <h3>Article Example</h3>
+                    <p>
+                        Published by <address>Example Author</address>
+                        on <time datetime="2026-12-10">December 10, 2026</time>.
+                    </p>
+                </header>
+
+                <p>
+                    This is normal text with <strong>strong emphasis</strong>,
+                    <em>emphasis</em>, <b>bold styling</b>, <i>italic styling</i>,
+                    <u>underlining</u>, <mark>highlighting</mark>, and
+                    <small>small print</small>.
+                </p>
+
+                <p>
+                    Subscript: H<sub>2</sub>O<br>
+                    Superscript: x<sup>2</sup><br>
+                    <s>Removed text</s>,
+                    <ins datetime="2026-12-10">inserted text</ins>,
+                    <del>deleted text</del>,
+                    <q>quoted text</q>, and
+                    <abbr title="HyperText Markup Language">HTML</abbr>.
+                </p>
+
+                <p>
+                    Keyboard shortcut: <kbd>Ctrl</kbd> + <kbd>C</kbd><br>
+                    Program output: <samp>Success</samp><br>
+                    Variable: <var>x</var><br>
+                    Code: <code>print("Hello")</code>
+                </p>
+
+                <pre><code>&lt;section&gt;
+    &lt;h2&gt;Preformatted HTML&lt;/h2&gt;
+&lt;/section&gt;</code></pre>
+
+                <blockquote cite="https://html.spec.whatwg.org/">
+                    HTML is the standard markup language for documents designed
+                    to be displayed in a web browser.
+                </blockquote>
+            </article>
+
+            <h3>Lists</h3>
+            <div class="grid">
+                <div class="card">
+                    <h4>Unordered List</h4>
+                    <ul>
+                        <li>Item one</li>
+                        <li>Item two
+                            <ul>
+                                <li>Nested item</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>Ordered List</h4>
+                    <ol start="3" type="A">
+                        <li>Third</li>
+                        <li>Fourth</li>
+                    </ol>
+                </div>
+
+                <div class="card">
+                    <h4>Description List</h4>
+                    <dl>
+                        <dt>HTML</dt>
+                        <dd>Structure</dd>
+                        <dt>CSS</dt>
+                        <dd>Presentation</dd>
+                        <dt>JavaScript</dt>
+                        <dd>Behavior</dd>
+                    </dl>
+                </div>
+            </div>
+
+            <h3>Links and References</h3>
+            <p>
+                <a href="https://html.spec.whatwg.org/" target="_blank"
+                   rel="noopener noreferrer">External link</a>
+                <a href="#text">Jump to text section</a>
+                <a href="mailto:example@example.com">Email link</a>
+                <a href="tel:+10000000000">Telephone link</a>
+            </p>
+
+            <h3>Table</h3>
+            <table>
+                <caption>Example browser support table</caption>
+                <colgroup>
+                    <col>
+                    <col>
+                    <col>
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th scope="col">Feature</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Forms</th>
+                        <td>Supported</td>
+                        <td rowspan="2">Native HTML</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Tables</th>
+                        <td>Supported</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">End of table</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="media">
+            <h2>Images and Media</h2>
+
+            <h3>Image</h3>
+            <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='180'%3E%3Crect width='100%25' height='100%25' fill='%232563eb'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-size='32' fill='white' font-family='sans-serif'%3EEmbedded SVG Image%3C/text%3E%3C/svg%3E"
+                alt="An embedded blue SVG image"
+                width="600"
+                height="180">
+
+            <h3>Picture Element</h3>
+            <picture>
+                <source
+                    media="(min-width: 600px)"
+                    srcset="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='100'%3E%3Crect width='100%25' height='100%25' fill='%2310b981'/%3E%3C/svg%3E">
+                <img
+                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='100'%3E%3Crect width='100%25' height='100%25' fill='%23f59e0b'/%3E%3C/svg%3E"
+                    alt="Responsive embedded image"
+                    width="300"
+                    height="100">
+            </picture>
+
+            <h3>Inline SVG</h3>
+            <svg width="300" height="120" role="img"
+                 aria-label="Example SVG illustration">
+                <rect width="300" height="120" fill="#312e81" rx="12"/>
+                <circle cx="60" cy="60" r="30" fill="#facc15"/>
+                <text x="110" y="68" fill="white" font-size="24">
+                    SVG text
+                </text>
+            </svg>
+
+            <h3>Video</h3>
+            <video controls width="600" preload="metadata"
+                   poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='338'%3E%3Crect width='100%25' height='100%25' fill='%23111827'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='32'%3EHTML5 Video%3C/text%3E%3C/svg%3E">
+                <source
+                    src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                    type="video/mp4">
+                <track
+                    kind="captions"
+                    src="data:text/vtt,WEBVTT%0A%0A00%3A00.000%20--%3E%2000%3A04.000%0AA%20sample%20video">
+                Your browser does not support HTML video.
+            </video>
+
+            <h3>Audio</h3>
+            <audio controls>
+                <source
+                    src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"
+                    type="audio/mpeg">
+                Your browser does not support HTML audio.
+            </audio>
+
+            <h3>Canvas Fallback</h3>
+            <canvas width="300" height="100">
+                This text is displayed if canvas is unsupported.
+            </canvas>
+        </section>
+
+        <section id="forms">
+            <h2>Forms and Controls</h2>
+
+            <form action="#forms" method="get">
+                <fieldset>
+                    <legend>Personal information</legend>
+
+                    <label for="name">Name:</label>
+                    <input id="name" name="name" type="text"
+                           placeholder="Your name" required autocomplete="name">
+                    <br>
+
+                    <label for="email">Email:</label>
+                    <input id="email" name="email" type="email"
+                           required autocomplete="email">
+                    <br>
+
+                    <label for="password">Password:</label>
+                    <input id="password" name="password" type="password"
+                           minlength="8">
+                    <br>
+
+                    <label for="birthday">Birthday:</label>
+                    <input id="birthday" name="birthday" type="date">
+                    <br>
+
+                    <label for="appointment">Appointment:</label>
+                    <input id="appointment" name="appointment"
+                           type="datetime-local">
+                    <br>
+
+                    <label for="month">Month:</label>
+                    <input id="month" name="month" type="month">
+                    <br>
+
+                    <label for="week">Week:</label>
+                    <input id="week" name="week" type="week">
+                    <br>
+
+                    <label for="time">Time:</label>
+                    <input id="time" name="time" type="time">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Other input types</legend>
+
+                    <label for="quantity">Quantity:</label>
+                    <input id="quantity" name="quantity" type="number"
+                           min="1" max="10" step="1" value="1">
+                    <br>
+
+                    <label for="volume">Volume:</label>
+                    <input id="volume" name="volume" type="range"
+                           min="0" max="100" value="50">
+                    <br>
+
+                    <label for="color">Color:</label>
+                    <input id="color" name="color" type="color" value="#2563eb">
+                    <br>
+
+                    <label for="website">Website:</label>
+                    <input id="website" name="website" type="url"
+                           placeholder="https://example.com">
+                    <br>
+
+                    <label for="phone">Phone:</label>
+                    <input id="phone" name="phone" type="tel">
+                    <br>
+
+                    <label for="search">Search:</label>
+                    <input id="search" name="search" type="search">
+                    <br>
+
+                    <label for="file">File:</label>
+                    <input id="file" name="file" type="file" multiple>
+                    <br>
+
+                    <label for="hidden">Hidden input:</label>
+                    <input id="hidden" name="hidden" type="hidden" value="secret">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Choice controls</legend>
+
+                    <input id="checkbox" name="newsletter" type="checkbox" checked>
+                    <label for="checkbox">Subscribe to newsletter</label>
+                    <br>
+
+                    <input id="radio-a" name="plan" type="radio" value="basic" checked>
+                    <label for="radio-a">Basic</label>
+                    <input id="radio-b" name="plan" type="radio" value="pro">
+                    <label for="radio-b">Pro</label>
+                    <br>
+
+                    <label for="browser">Choose a browser:</label>
+                    <input id="browser" name="browser" list="browsers">
+                    <datalist id="browsers">
+                        <option value="Chrome">
+                        <option value="Firefox">
+                        <option value="Safari">
+                        <option value="Edge">
+                    </datalist>
+                    <br>
+
+                    <label for="country">Country:</label>
+                    <select id="country" name="country">
+                        <optgroup label="North America">
+                            <option>Canada</option>
+                            <option selected>United States</option>
+                            <option>Mexico</option>
+                        </optgroup>
+                        <optgroup label="Europe">
+                            <option>France</option>
+                            <option>Germany</option>
+                        </optgroup>
+                    </select>
+                    <br>
+
+                    <label for="message">Message:</label>
+                    <br>
+                    <textarea id="message" name="message" rows="4"
+                              maxlength="500"
+                              placeholder="Enter a message"></textarea>
+                </fieldset>
+
+                <label for="upload-again">Another file input:</label>
+                <input id="upload-again" name="upload-again" type="file"
+                       accept="image/*">
+
+                <br>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+                <button type="button">Plain button</button>
+            </form>
+
+            <h3>Progress and Measurement</h3>
+            <label for="progress">Download progress:</label>
+            <progress id="progress" value="70" max="100">70%</progress>
+            <br>
+
+            <label for="rating">Rating:</label>
+            <meter id="rating" min="0" max="10" low="3" high="8"
+                   optimum="9" value="7">7 out of 10</meter>
+
+            <form oninput="result.value = Number(a.value) + Number(b.value)">
+                <label for="a">Number A:</label>
+                <input id="a" type="number" value="10">
+                <label for="b">Number B:</label>
+                <input id="b" type="number" value="5">
+                <output name="result" for="a b">15</output>
+            </form>
+        </section>
+
+        <section id="interactive">
+            <h2>Interactive and Disclosure Elements</h2>
+
+            <details>
+                <summary>Open this details element</summary>
+                <p>
+                    The <code>&lt;details&gt;</code> element creates native,
+                    openable content.
+                </p>
+            </details>
+
+            <details open>
+                <summary>This section starts open</summary>
+                <p>Details can use the <code>open</code> attribute.</p>
+            </details>
+
+            <dialog open>
+                <p>This dialog starts open.</p>
+                <form method="dialog">
+                    <button>Close</button>
+                </form>
+            </dialog>
+
+            <h3>Popover</h3>
+            <button popovertarget="message-popover">
+                Open popover
+            </button>
+            <div id="message-popover" popover>
+                <p>This is a native HTML popover.</p>
+                <button popovertarget="message-popover"
+                        popovertargetaction="hide">
+                    Close
+                </button>
+            </div>
+        </section>
+
+        <section id="other">
+            <h2>Other HTML Elements</h2>
+
+            <h3>Map and Areas</h3>
+            <p>
+                <img
+                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='100'%3E%3Crect width='400' height='100' fill='%23dc2626'/%3E%3C/svg%3E"
+                    alt="Clickable map image"
+                    width="400"
+                    height="100"
+                    usemap="#example-map">
+            </p>
+            <map name="example-map">
+                <area shape="rect" coords="0,0,200,100"
+                      href="#text" alt="Text section">
+                <area shape="rect" coords="200,0,400,100"
+                      href="#media" alt="Media section">
+            </map>
+
+            <h3>Embedded Document</h3>
+            <iframe
+                title="Embedded HTML document"
+                srcdoc="<h2>Iframe Content</h2><p>This is HTML inside an iframe.</p>">
+            </iframe>
+
+            <h3>Object and Embed</h3>
+            <object
+                data="data:text/html,%3Chtml%3E%3Cbody style='font-family:sans-serif'%3EObject content%3C/body%3E%3C/html%3E"
+                type="text/html"
+                width="300"
+                height="100">
+                Object fallback content
+            </object>
+
+            <h3>Ruby Annotation</h3>
+            <ruby>
+                漢 <rp>(</rp><rt>kan</rt><rp>)</rp>
+                字 <rp>(</rp><rt>ji</rt><rp>)</rp>
+            </ruby>
+
+            <h3>Template</h3>
+            <template id="example-template">
+                <div>This template is inert until activated.</div>
+            </template>
+
+            <h3>MathML</h3>
+            <math display="block">
+                <mfrac>
+                    <mn>1</mn>
+                    <mn>2</mn>
+                </mfrac>
+                <mo>+</mo>
+                <msqrt>
+                    <mn>16</mn>
+                </msqrt>
+                <mo>=</mo>
+                <mn>4.5</mn>
+            </math>
+
+            <h3>Figure and Caption</h3>
+            <figure>
+                <svg width="240" height="80" role="img"
+                     aria-label="Blue figure illustration">
+                    <rect width="240" height="80" rx="8" fill="#2563eb"/>
+                </svg>
+                <figcaption>Figure 1: An HTML5 SVG illustration.</figcaption>
+            </figure>
+
+            <h3>Aside</h3>
+            <aside>
+                <p>This is related, supplementary content.</p>
+            </aside>
+
+            <h3>Text Direction</h3>
+            <p dir="rtl">هذا نص عربي من اليمين إلى اليسار.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 HTML Demonstration</p>
+        <address>
+            Contact: <a href="mailto:example@example.com">example@example.com</a>
+        </address>
+    </footer>
+
+    <noscript>
+        <p>This page also works without JavaScript.</p>
+    </noscript>
+</body>
+</html>

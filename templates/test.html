@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Capabilities Demo</title>
+</head>
+<body>
+
+  <!-- 1. Semantic Structure -->
+  <header>
+    <h1>Native HTML Capabilities</h1>
+  </header>
+
+  <main>
+    <!-- 2. Built-in Form Validation & Native Pickers -->
+    <section>
+      <h2>Smart Forms</h2>
+      <form>
+        <label for="email">Email (Required):</label>
+        <input id="email" type="email" placeholder="you@example.com" required>
+
+        <label for="date">Date Picker:</label>
+        <input id="date" type="date">
+
+        <label for="color">Color Picker:</label>
+        <input id="color" type="color" value="#3b82f6">
+
+        <label for="browser">Autocomplete List:</label>
+        <input id="browser" list="browsers" placeholder="Choose or type...">
+        <datalist id="browsers">
+          <option value="Chrome">
+          <option value="Firefox">
+          <option value="Safari">
+        </datalist>
+
+        <button type="submit">Validate & Submit</button>
+      </form>
+    </section>
+
+    <!-- 3. Zero-JS Interactive Accordion & Popover -->
+    <section>
+      <h2>Interactive UI</h2>
+      <details>
+        <summary>Click to expand native accordion</summary>
+        <p>This toggle works natively without a single line of JavaScript.</p>
+      </details>
+
+      <button popovertarget="info-box">Open Native Popover</button>
+      <div id="info-box" popover>
+        Click outside or press Esc to close this popover!
+      </div>
+    </section>
+
+    <!-- 4. Editable Content & Progress Bars -->
+    <section>
+      <h2>Live Editing & Meters</h2>
+      <p contenteditable="true">Click directly on this text to edit it in the browser.</p>
+      <label for="progress">Task Progress:</label>
+      <progress id="progress" value="70" max="100">70%</progress>
+    </section>
+
+    <!-- 5. Inline Vector Graphics (SVG) -->
+    <section>
+      <h2>Vector Graphics</h2>
+      <svg width="100" height="100">
+        <circle cx="50" cy="50" r="40" fill="#10b981" />
+      </svg>
+    </section>
+  </main>
+
+</body>
+</html>
